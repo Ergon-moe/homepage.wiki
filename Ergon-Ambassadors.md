@@ -4,6 +4,7 @@ This is the list of Ergon Ambassadors, they are your local contacts
 |Nickname | Country   | Region   | Contact                  |
 ----------|-----------|----------|--------------------------|
 | Licho   | Poland 🇵🇱 | Podlaskie |@karol92licho at telegram |
+| Noam    | Israel 🇮🇱 | Shoham    |noam10trobishi@gmail.com  |
 
 
 
